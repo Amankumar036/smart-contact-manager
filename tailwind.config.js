@@ -1,0 +1,13 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [ "./src/main/resources/templates/**/*.html",
+    "./src/main/resources/static/**/*.js"],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+  darkMode:"class"
+}
+
+
+// "./src/main/resources/templates/**/*.{html,js}"

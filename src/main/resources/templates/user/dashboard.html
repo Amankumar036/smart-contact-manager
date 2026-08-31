@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" th:replace="~{base::parent(~{::#content},~{::title})}">
+<head>
+    <title data-th-text="${loggedInUser.name} + '|SCM'" >Profile page</title>
+</head>
+    
+<body>
+       <div id="content">
+   
+        <div th:if="${loggedInUser}">
+       <div data-th-replace="~{user/sidebar::sidebar}"></div>
+        </div>
+
+
+    <div  class="sm:pl-64  pt-20" style="height: 1000px;">
+      <h1>THIS IS <span class="text-red-400 font-bold">Dashboard</span> PAGE</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi earum velit reprehenderit voluptatem asperiores, harum ea corporis unde quo quis tenetur, enim ratione ullam officiis optio quod laborum id? Explicabo quos, harum corrupti nobis vitae et optio obcaecati numquam magni maiores odit enim assumenda rerum, animi culpa quibusdam! Officia, quaerat.</p>
+    </div>
+
+    </div>
+</body>
+</html>
